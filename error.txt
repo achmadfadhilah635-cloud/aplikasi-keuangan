@@ -1,0 +1,36 @@
+﻿python : Traceback (most recent call last):
+At line:1 char:2
++ (python manage.py check) *>&1 | Out-File -FilePath error.txt -Encodin ...
++  ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\file ori git\Income-Expense-Management\manage.py", line 22, in <module>
+    main()
+    ~~~~^^
+  File "D:\file ori git\Income-Expense-Management\manage.py", line 18, in main
+    execute_from_command_line(sys.argv)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\management\__init
+__.py", line 419, in execute_from_command_line
+    utility.execute()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\management\__init
+__.py", line 395, in execute
+    django.setup()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\__init__.py", line 
+24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\apps\registry.py", 
+line 122, in populate
+    app_config.ready()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\site-packages\allauth\account\apps.py", 
+line 19, in ready
+    raise ImproperlyConfigured(
+        f"{required_mw} must be added to settings.MIDDLEWARE"
+    )
+django.core.exceptions.ImproperlyConfigured: allauth.account.middleware.AccountMiddleware must be added to 
+settings.MIDDLEWARE
